@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aakash Srivastav - Portfolio">
+    <meta name="author" content="Aakash Srivastav">
+
+    <title>Aakash Srivastav - Portfolio</title>
+
+    <link rel="shortcut icon" href="{{ url_for('static', filename='images/gt_favicon.png') }}">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Alice&family=Open+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="http://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.no-icons.min.css" rel="stylesheet">
+    <!-- Icon font -->
+    <link href="http://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css" rel="stylesheet">
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+
+<header id="header">
+    <div id="head" class="parallax" parallax-speed="1">
+        <h1 id="logo" class="text-center">
+            <img class="img-circle" src="{{ url_for('static', filename='images/aakash.jpg') }}" alt="Aakash Srivastav">
+            <span class="title">Aakash Srivastav</span>
+            <span class="tagline">Data Analyst | AI Enthusiast</span>
+        </h1>
+    </div>
+
+    <nav class="navbar navbar-default navbar-sticky">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+
+            <div class="navbar-collapse collapse">
+                <ul class="nav navbar-nav">
+                    <li class="active"><a href="#">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Core Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="{{ url_for('static', filename='resume/Aakash_Srivastav_Resume.pdf') }}" download target="_blank" class="resume-btn">Download Resume</a>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main id="main">
+
+    <div class="container">
+
+        <div class="row topspace">
+            <div class="col-sm-8 col-sm-offset-2">
+
+                <!-- About -->
+                <section id="about" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">About Me</h1>
+                    </header>
+                    <div class="entry-content">
+                        <p>Analytical and detail-oriented Data Analyst with 2 years of experience in data collection, automation, and visualization. Skilled in Python, SQL, and data scraping with Selenium. Experienced in transforming raw data into actionable insights using Power BI and Tableau. Adept at predictive analytics and machine learning to drive strategic decisions. Eager to contribute technical skills and data-driven thinking in fast-paced environments.</p>
+                    </div>
+                </section>
+
+                <!-- Core Skills -->
+                <section id="skills" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Core Skills</h1>
+                    </header>
+                    <div class="entry-content">
+                        <ul>
+                            <li>Python, SQL, PostgreSQL</li>
+                            <li>Power BI, Tableau</li>
+                            <li>Data Scraping (Selenium, BeautifulSoup)</li>
+                            <li>Machine Learning & Predictive Analytics</li>
+                            <li>FastAPI, Automation Pipelines</li>
+                            <li>NumPy, Scikit-Learn, Matplotlib, Seaborn</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Experience -->
+                <section id="experience" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Experience</h1>
+                    </header>
+                    <div class="entry-content">
+                        <h3>Junior Data Analyst – Cardwatch POS (Canada) | Jan 2024 – May 2024</h3>
+                        <ul>
+                            <li>Developed and deployed automated data collection tools using Python and Selenium.</li>
+                            <li>Conducted data audits and cleaning to enhance data quality.</li>
+                            <li>Integrated automated pipelines for seamless data ingestion into PostgreSQL databases.</li>
+                        </ul>
+
+                        <h3>Data Analyst – Seair Info Solutions (India) | Jan 2023 – Dec 2023</h3>
+                        <ul>
+                            <li>Designed and optimized SQL queries to improve data accuracy and performance.</li>
+                            <li>Automated data validation and transformation processes using Python.</li>
+                            <li>Implemented web scraping tools for network data acquisition, reducing manual effort.</li>
+                        </ul>
+
+                        <h3>Product Analyst – Pinnacleworks Infotech (India) | May 2022 – Dec 2022</h3>
+                        <ul>
+                            <li>Evaluated and optimized Automated Speech Recognition (ASR) models.</li>
+                            <li>Created automated benchmarking pipeline improving model accuracy by 55%.</li>
+                            <li>Integrated FastAPI with Python scripts for API testing and deployment.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Education -->
+                <section id="education" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Education</h1>
+                    </header>
+                    <div class="entry-content">
+                        <h3>Durham College – Canada (2025)</h3>
+                        <p>Postgraduate Diploma in Artificial Intelligence</p>
+
+                        <h3>Durham College – Canada (2024)</h3>
+                        <p>Postgraduate Diploma in Data Analytics</p>
+
+                        <h3>University of Delhi – India (2019–2022)</h3>
+                        <p>Bachelor of Science in Mathematics</p>
+                    </div>
+                </section>
+
+                <!-- Projects -->
+                <section id="projects" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Projects</h1>
+                    </header>
+                    <div class="entry-content">
+                        <h3>Smart Stock Project</h3>
+                        <ul>
+                            <li>Engineered a rule-based inventory management system using the Experta library to proactively manage stock levels, prevent overstocking and stockouts, and optimize reordering processes.</li>
+                            <li>Implemented dynamic rules to adjust inventory thresholds based on real-time sales data, improving system responsiveness and adapting to changes in market demand.</li>
+                            <li>Integrated a sophisticated rule set to handle advanced scenarios, including bulk order fulfillment, minimum order quantity compliance, and cost-effective bulk-discount purchasing.</li>
+                        </ul>
+
+                        <h3>Description-Based Product Recommendation System</h3>
+                        <ul>
+                            <li>Built a recommendation engine using Sentence Transformers and APIs to suggest products based on semantic similarity.</li>
+                            <li>Matched input descriptions to product metadata using semantic similarity.</li>
+                            <li>Deployed in a user-facing web app for real-time recommendations.</li>
+                        </ul>
+
+                        <h3>Star Classification Using Machine Learning</h3>
+                        <ul>
+                            <li>Developed classification models (Random Forest, SVM, Logistic Regression) to categorize stars based on parameters.</li>
+                            <li>Performed EDA using Matplotlib and Seaborn.</li>
+                            <li>Achieved over 90% accuracy with optimized hyperparameters.</li>
+                        </ul>
+
+                        <h3>News Scraping and Stock Analysis</h3>
+                        <ul>
+                            <li>Scraped financial news using Selenium and BeautifulSoup</li>
+                            <li>Extracted and matched stock symbols to related industry sectors.</li>
+                            <li>Pulled 30-day historical data from Yahoo Finance.</li>
+                            <li>Generated automated buy/wait/sell recommendations with visual trend plots.</li>
+                            <li>Exported all results including plots, news, and decisions for reporting.</li>
+                        </ul>
+
+                        <h3>Eye Disease Prediction Web App</h3>
+                        <ul>
+                            <li>Developed a convolutional neural network (CNN) model using TensorFlow/Keras to detect various eye diseases from fundus images.</li>
+                            <li>Deployed the model as a web application allowing users to upload images and receive predictions in real time.</li>
+                        </ul>
+
+                        <h3>ClassifyMail Project</h3>
+                        <ul>
+                            <li>Built an LLM-powered Email Classifier App that classifies emails based on subject and body input.</li>
+                            <li>Implemented summarization to condense long emails into key insights.</li>
+                            <li>Automated draft reply generation with context-aware responses using LLMs.</li>
+                        </ul>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer id="footer" class="topspace">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 widget">
+                <h3 class="widget-title">Contact</h3>
+                <div class="widget-body">
+                    <p><a href="mailto:aakashsrivastav2303@gmail.com">aakashsrivastav2303@gmail.com</a><br>
+                    Oshawa, Ontario L1L 0S8 | 905-924-6053</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 widget">
+                <h3 class="widget-title">Follow Me</h3>
+                <div class="widget-body">
+                    <p class="follow-me-icons">
+                        <a href="https://www.linkedin.com/in/aakash-srivastav2303/" target="_blank"><i class="fa fa-linkedin"></i></a>
+                        <a href="https://github.com/Aakash-Srivastav" target="_blank"><i class="fa fa-github"></i></a>
+                        <a href="{{ url_for('static', filename='resume/Aakash_Srivastav_Resume.pdf') }}" download target="_blank" class="resume-btn">Download Resume</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<footer id="underfooter">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 widget">
+                <div class="widget-body">
+                    <p class="text-right">&copy; 2025 Aakash Srivastav. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+<script src="http://netdna.bootstrapcdn.com/bootstrap/3.0.0/js/bootstrap.min.js"></script>
+</body>
+</html>
